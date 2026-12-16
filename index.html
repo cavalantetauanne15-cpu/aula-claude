@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula ao vivo: o Claude trabalhando no seu delivery</title>
+<meta name="claude:search" content="Página de vendas de uma aula ao vivo de 2 horas para donos de delivery, restaurante e confeitaria sobre usar o Claude como funcionário do negócio. Mostra a data, a lista do que o Claude faz ao vivo, quem conduz, o preço de lançamento com contagem regressiva e perguntas frequentes. Visual escuro em marrom, creme, vermelho e amarelo, estilo landing page de webinar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#17110e;--bg2:#221915;--cream:#F1EADC;--card:#FBF5E8;--brown:#4B3B2F;--red:#9E1712;--cta:#C8231A;--yellow:#F6E49B;--muted:#cbbfae}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.6vw,48px)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.y{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cta);color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding:18px 30px;border-radius:999px;min-height:56px;border:2px solid var(--yellow);box-shadow:0 10px 30px rgba(200,35,26,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+section{padding:80px 0}
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%{left:-60%}55%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.ticker{background:var(--yellow);color:#2a1d14;overflow:hidden;white-space:nowrap;position:relative;z-index:5}
+.ticker div{display:inline-flex;align-items:center;gap:22px;padding:11px 0;animation:tick 28s linear infinite;font-weight:800;font-size:13px;letter-spacing:.08em}
+.ticker i{font-style:normal;color:var(--red)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+<div class="ticker" aria-label="Exclusivo para donos de negócios do food. Inscrições abertas."><div aria-hidden="true"><span>EXCLUSIVO PARA DONOS DE NEGÓCIOS DO FOOD</span><i>✦</i><span>INSCRIÇÕES ABERTAS</span><i>✦</i><span>AULA AO VIVO · TERÇA, 22/12 ÀS 9H</span><i>✦</i><span>EXCLUSIVO PARA DONOS DE NEGÓCIOS DO FOOD</span><i>✦</i><span>INSCRIÇÕES ABERTAS</span><i>✦</i><span>AULA AO VIVO · TERÇA, 22/12 ÀS 9H</span><i>✦</i><span>EXCLUSIVO PARA DONOS DE NEGÓCIOS DO FOOD</span><i>✦</i><span>INSCRIÇÕES ABERTAS</span><i>✦</i><span>AULA AO VIVO · TERÇA, 22/12 ÀS 9H</span><i>✦</i><span>EXCLUSIVO PARA DONOS DE NEGÓCIOS DO FOOD</span><i>✦</i><span>INSCRIÇÕES ABERTAS</span><i>✦</i><span>AULA AO VIVO · TERÇA, 22/12 ÀS 9H</span><i>✦</i><span>EXCLUSIVO PARA DONOS DE NEGÓCIOS DO FOOD</span><i>✦</i><span>INSCRIÇÕES ABERTAS</span><i>✦</i><span>AULA AO VIVO · TERÇA, 22/12 ÀS 9H</span><i>✦</i><span>EXCLUSIVO PARA DONOS DE NEGÓCIOS DO FOOD</span><i>✦</i><span>INSCRIÇÕES ABERTAS</span><i>✦</i><span>AULA AO VIVO · TERÇA, 22/12 ÀS 9H</span><i>✦</i></div></div>
+
+<style>
+.cover{position:relative;min-height:100svh;display:flex;flex-direction:column;background:#120c0a;overflow:hidden}
+.cover>img{position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:60% 30%}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120c0a 38%,rgba(18,12,10,.85) 50%,rgba(18,12,10,0) 75%),linear-gradient(0deg,#120c0a 0%,rgba(18,12,10,0) 30%);z-index:1}
+.logo{height:46px;width:auto;display:block}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;padding:22px 28px;font-size:11px;letter-spacing:.22em;font-weight:600;color:var(--cream);line-height:1.4;width:100%;max-width:1240px;margin:0 auto}
+.top span:last-child{text-align:right}
+.cbody{position:relative;z-index:2;flex:1;display:flex;align-items:center;width:100%;max-width:1240px;margin:0 auto;padding:20px 28px 60px}
+.cbody>div{max-width:600px}
+.tag{display:inline-block;background:var(--red);color:var(--cream);font-weight:800;font-size:14px;padding:9px 16px;border-radius:999px;margin-bottom:24px;border:1px solid var(--yellow)}
+.cover h1{font-size:clamp(46px,7.2vw,92px);letter-spacing:-.055em;line-height:.95;text-transform:lowercase;color:#fff;margin-bottom:24px}
+.cover p.sub{font-size:19px;color:var(--cream);opacity:.85;max-width:520px;margin:0 0 30px}
+.when{display:flex;flex-wrap:wrap;gap:10px 22px;margin:26px 0 0;font-weight:600;font-size:15px}
+.when b{color:var(--yellow)}
+.sig{margin-top:34px;padding-top:18px;border-top:1px solid rgba(241,234,220,.2);font-size:14px;color:var(--muted);max-width:480px}
+.sig b{color:var(--cream)}
+@media(max-width:860px){.cover>img{width:100%;height:62%;object-position:62% 20%}.cover::before{background:linear-gradient(0deg,#120c0a 42%,rgba(18,12,10,.7) 55%,rgba(18,12,10,0) 70%)}.cbody{align-items:flex-end;padding-top:46svh}}
+</style>
+<header class="cover">
+  <img src="capa.jpg" alt="Tauanne Cavalcante palestrando no palco do TP Experience">
+  <div class="top"><img class="logo" src="logo-tp.png" alt="TP Tráfego Pago"></div>
+  <div class="cbody"><div>
+    <span class="tag">AULA AO VIVO · TERÇA, 22/12 · 9H</span>
+    <h1>o <span class="y">claude</span> trabalhando no seu delivery</h1>
+    <p class="sub">Em 2 horas, ao vivo, você vê o Claude fazendo na minha tela o que hoje toma o seu dia: cardápio, avaliações, estratégias, análises completas, posts e edições.</p>
+    <a class="btn" href="https://pay.kiwify.com.br/GPEGr9Q" data-cta>Quero minha vaga a partir de R$ 47</a>
+    <div class="when"><span>📅 <b>Terça, 22 de dezembro</b></span><span>⏰ <b>9h às 11h</b> (Brasília)</span><span>💻 <b>Online, ao vivo</b></span></div>
+    <p class="sig"><b>Tauanne Cavalcante</b> · 9 anos como cozinheira, mais de 10 negócios abertos no food e hoje CEO da TP: +R$ 50 milhões em vendas para os clientes em 2026.</p>
+  </div></div>
+</header>
+
+<style>
+.count{background:var(--red);padding:26px 0}
+.cgrid{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.cgrid p{margin:0;font-weight:700;font-size:18px}
+.clock{display:flex;gap:10px}
+.clock div{background:rgba(0,0,0,.25);border-radius:14px;padding:10px 14px;text-align:center;min-width:72px}
+.clock b{display:block;font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.clock small{font-size:12px;opacity:.85}
+</style>
+<div class="count">
+  <div class="wrap cgrid">
+    <p id="ctext">A aula começa terça, 22/12, às 9h</p>
+    <div class="clock" aria-live="polite"><div><b id="cd">0</b><small>dias</small></div><div><b id="ch">0</b><small>horas</small></div><div><b id="cm">0</b><small>min</small></div><div><b id="cs">0</b><small>seg</small></div></div>
+  </div>
+</div>
+
+<style>
+.list{background:var(--cream);color:#2a1d14}
+.list h2{color:var(--brown);max-width:760px}
+.list h2 .r{color:var(--red)}
+.list .lead{font-size:18px;color:#5b4a3d;max-width:640px;margin:18px 0 40px}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;list-style:none;padding:0;margin:0}
+.items>li{background:var(--card);border-radius:22px;padding:28px 26px;box-shadow:0 2px 0 rgba(75,59,47,.12);border-top:6px solid var(--red)}
+.items h3{font-size:30px;color:var(--brown);margin-bottom:8px}
+.items>li>p{margin:0 0 16px;font-weight:700;color:var(--red);font-size:17px;line-height:1.35}
+.items ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.items ul li{position:relative;padding-left:26px;font-size:16px;line-height:1.45;color:#4d3d31}
+.items .plus{background:var(--red);border-top-color:var(--yellow);display:flex;flex-direction:column;justify-content:center}.items .plus h3{color:var(--yellow)}.items .plus p{color:var(--cream);font-weight:600}.items .plus .btn{align-self:flex-start;font-size:16px;padding:14px 22px;min-height:48px;background:var(--bg)}
+.items ul li::before{content:"✓";position:absolute;left:0;top:0;color:var(--red);font-weight:900}
+</style>
+<section class="list">
+  <div class="wrap">
+    <h2>O que o Claude vai fazer <span class="r">por você</span>, ao vivo</h2>
+    <p class="lead">Ninguém precisa de mais uma aula sobre o que qualquer IA faz hoje. Aqui você vê como integrar o Claude no seu computador pra ele abrir as suas ferramentas e fazer o trabalho por você. São 5 frentes do seu negócio, e em cada uma ele faz o trabalho na minha tela, ao vivo, do começo ao fim.</p>
+    <ul class="items" id="items"></ul>
+  </div>
+</section>
+
+<style>
+.diff{background:var(--bg2)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.diff p{color:var(--muted);font-size:18px}
+.vs{display:grid;gap:14px}
+.vs div{border-radius:20px;padding:22px 24px}
+.vs .a{background:rgba(241,234,220,.06);border:1px solid rgba(241,234,220,.12)}
+.vs .b{background:var(--red);border:2px solid var(--yellow)}
+.vs b{display:block;font-size:13px;letter-spacing:.08em;margin-bottom:6px;opacity:.8}
+.vs span{font-size:19px;font-weight:700;line-height:1.35}
+@media(max-width:860px){.dgrid{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="diff">
+  <div class="wrap dgrid">
+    <div>
+      <h2>Um funcionário novo, que mexe no seu <span class="y">computador</span></h2>
+      <p>A maioria das aulas de IA ensina a pedir um texto e copiar de um lugar pro outro. Aqui você vê o Claude abrindo as ferramentas que você já usa, como iFood, Instagram, Google e WhatsApp, e fazendo a tarefa inteira, enquanto você só aprova.</p>
+      <p>É assim que eu uso hoje na TP: ele responde lead, monta conteúdo, organiza cardápio e manda mensagem. Na aula eu abro a minha tela e mostro.</p>
+    </div>
+    <div class="vs">
+      <div class="a"><b>O QUE TODO MUNDO MOSTRA</b><span>A IA escrevendo um texto pra você copiar e colar.</span></div>
+      <div class="b"><b>O QUE VOCÊ VAI VER</b><span>O Claude abrindo o iFood, o Instagram e o Google e fazendo o trabalho sozinho.</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--bg)}
+.how h2{margin-bottom:36px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.steps div{background:var(--bg2);border-radius:22px;padding:26px 24px;border:1px solid rgba(241,234,220,.08)}
+.steps strong{display:block;font-size:26px;color:var(--yellow);letter-spacing:-.03em;margin-bottom:6px}
+.steps p{margin:0;color:var(--muted);font-size:16px}
+</style>
+<section class="how">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="steps">
+      <div><strong>Ao vivo</strong><p>Terça, 22/12, das 9h às 11h (Brasília), direto da minha tela pra sua.</p></div>
+      <div><strong>2 horas</strong><p>Tempo pra ver o Claude fazendo cada tarefa com calma e tirar suas dúvidas no final.</p></div>
+      <div><strong>Passo a passo da integração</strong><p>Como deixar o Claude conectado no seu computador pra ele fazer o mesmo no seu negócio.</p></div>
+      <div><strong>Gravação vitalícia</strong><p>No ingresso com gravação, você assiste quando quiser, pra sempre.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.who{background:#FBF7F0;color:#2a1d14;padding:0 0 80px;text-align:center}
+.who .ph{position:relative;max-width:620px;margin:0 auto;height:min(78vh,640px);overflow:hidden}
+.who .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.who .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#FBF7F0 0%,rgba(251,247,240,0) 38%),linear-gradient(90deg,#FBF7F0 0%,rgba(251,247,240,0) 14%,rgba(251,247,240,0) 86%,#FBF7F0 100%)}
+.who .lab{display:block;margin-top:-10px;position:relative;font-size:13px;font-weight:700;letter-spacing:.32em;color:var(--red)}
+.who h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(44px,7vw,68px);letter-spacing:-.01em;color:#2a1d14;margin:14px 0 14px}
+.who .tl{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(22px,3.2vw,30px);line-height:1.3;color:var(--red);max-width:640px;margin:0 auto 30px}
+.who .tx{max-width:560px;margin:0 auto 18px;font-size:18px;line-height:1.75;color:#5b4a3d}
+.who .tx b{color:#2a1d14}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:620px;margin:40px auto 0}
+.stats div{background:#fff;border:1px solid #efe6d8;border-radius:22px;padding:26px 16px;box-shadow:0 10px 30px rgba(75,59,47,.06)}
+.stats b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:clamp(30px,5vw,42px);color:var(--red);line-height:1.1;margin-bottom:6px}
+.stats span{font-size:16px;color:#4d3d31;line-height:1.4;display:block}
+.proof{max-width:900px;margin:48px auto 0;border-radius:26px;overflow:hidden;text-align:left}
+.proof img{width:100%;display:block}
+.proof p{margin:0;background:var(--brown);color:var(--cream);padding:14px 20px;font-size:15px}
+</style>
+<section class="who">
+  <div class="ph"><img src="hero2.jpg" alt="Tauanne Cavalcante"></div>
+  <div class="wrap">
+    <span class="lab">QUEM VAI TE CONDUZIR</span>
+    <h2>Tauanne Cavalcante</h2>
+    <p class="tl">De cozinheira a empresária.<br>Hoje, referência pra quem vive do food.</p>
+    <p class="tx">Fui cozinheira por 9 anos e comecei a empreender com marmita congelada dentro de casa, com um fogão de quatro bocas e o freezer da família.</p>
+    <p class="tx">Essa marmitaria virou a <b>TP Tráfego Pago</b>, que hoje cuida das vendas de negócios do food em todo o Brasil. Uso o Claude todos os dias na operação e ensino meus clientes a usarem IA pra melhorar a performance de vendas e otimizar o tempo. É exatamente isso que eu vou abrir pra você.</p>
+    <div class="stats">
+      <div><b>+R$ 50 mi</b><span>em vendas para os clientes da TP em 2026</span></div>
+      <div><b>+400</b><span>empresas atendidas pela TP</span></div>
+      <div><b>9 anos</b><span>como cozinheira</span></div>
+      <div><b>+10</b><span>negócios abertos no food como CEO</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.offer{background:radial-gradient(ellipse at 50% 0%,rgba(158,23,18,.55),transparent 65%),var(--bg);text-align:center}
+.box{max-width:620px;margin:0 auto;background:var(--bg2);border:2px solid var(--yellow);border-radius:30px;padding:44px 28px}
+.box h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.box ul{list-style:none;padding:0;margin:22px 0;text-align:left;display:grid;gap:10px}
+.box li{padding-left:30px;position:relative;font-weight:600}
+.box li::before{content:"✓";position:absolute;left:0;color:var(--yellow);font-weight:900}
+.old{color:var(--muted);text-decoration:line-through;font-size:18px}
+.big{font-size:clamp(56px,9vw,84px);font-weight:900;letter-spacing:-.05em;color:var(--yellow);line-height:1;margin:6px 0}
+.box .note{color:var(--muted);font-size:15px;margin:8px 0 26px}
+.box .btn{width:100%}
+.oh{margin-bottom:14px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;max-width:920px;margin:24px auto 0;align-items:stretch}
+.plans .box{max-width:none;margin:0;display:flex;flex-direction:column;border-color:rgba(241,234,220,.2);position:relative}
+.plans .box.best{border-color:var(--yellow);box-shadow:0 20px 60px rgba(158,23,18,.35)}
+.plans h3{font-size:24px;text-align:left}
+.plans .box ul{flex:1}
+.box li.no{opacity:.55}.box li.no::before{content:"✕";color:var(--muted)}
+.pick{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--yellow);color:#2a1d14;font-weight:800;font-size:12px;letter-spacing:.08em;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.btn.ghost{background:transparent;border-color:var(--cream);box-shadow:none}
+.lote{display:inline-block;background:var(--red);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+</style>
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <h2 class="oh">Escolha o seu ingresso</h2>
+    <span class="lote" id="lote">Vagas abertas até o início da aula</span>
+    <div class="plans">
+    <div class="box">
+      <h3>Ao vivo</h3>
+      <ul>
+        <li>Aula ao vivo de 2 horas, terça, 22/12, às 9h</li>
+        <li>O Claude fazendo o trabalho do seu delivery por você</li>
+        <li>O passo a passo pra integrar o Claude no seu computador</li>
+        <li>Grupo de WhatsApp com o link e os avisos</li>
+        <li class="no">Sem gravação</li>
+      </ul>
+      <div class="big">R$ 47</div>
+      <p class="note">Pagamento único no Pix ou cartão</p>
+      <a class="btn ghost" href="https://pay.kiwify.com.br/GPEGr9Q" data-plan="live">Quero o ao vivo</a>
+    </div>
+    <div class="box best">
+      <span class="pick">MELHOR OPÇÃO</span>
+      <h3>Ao vivo + gravação vitalícia</h3>
+      <ul>
+        <li>Tudo do ingresso ao vivo</li>
+        <li>Gravação completa pra assistir quando quiser</li>
+        <li>Acesso vitalício: volta na aula sempre que precisar configurar algo</li>
+        <li>Ideal pra mostrar pra sua equipe</li>
+      </ul>
+      <div class="big">R$ 97</div>
+      <p class="note">Pagamento único no Pix ou cartão</p>
+      <a class="btn" href="https://pay.kiwify.com.br/ZfDXfa1" data-plan="rec">Quero com a gravação</a>
+    </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--bg2)}
+.faq h2{margin-bottom:30px}
+.faq details{border-bottom:1px solid rgba(241,234,220,.15);padding:6px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--yellow);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 18px;color:var(--muted);max-width:760px}
+footer{padding:36px 20px;text-align:center;color:var(--muted);font-size:14px;background:var(--bg)}
+</style>
+<section class="faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+<footer>TP Tráfego Pago · Aula ao vivo de 22/12/2026, às 9h (Brasília)</footer>
+
+<style>
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--red);color:var(--cream);text-align:center;padding:12px 16px calc(14px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(0,0,0,.35);transform:translateY(110%);transition:transform .3s}
+.sticky.on{transform:none}
+.sticky p{margin:0 0 10px;font-weight:700;font-size:15px}
+.sticky a{display:inline-block;background:#fff;color:var(--red);font-weight:800;letter-spacing:.1em;font-size:15px;padding:13px 34px;border-radius:999px;text-decoration:none}
+footer{padding-bottom:130px}
+</style>
+<div class="sticky" id="sticky"><p>Aula ao vivo terça, 22/12, às 9h. As vagas fecham no início da aula.</p><a href="https://pay.kiwify.com.br/GPEGr9Q">QUERO MINHA VAGA</a></div>
+<script>
+{
+const CHECKOUT_LIVE = "https://pay.kiwify.com.br/GPEGr9Q"; // link da Kiwify (R$ 47, ao vivo)
+const CHECKOUT_REC = "https://pay.kiwify.com.br/ZfDXfa1"; // link da Kiwify (R$ 97, com gravação vitalícia)
+const LIVE = new Date("2026-12-22T09:00:00-03:00");
+const items = [
+  ["Cardápio","Ele abre o seu cardápio e arruma tudo por você",["Reorganiza categorias, ordem e combos","Reescreve a descrição de cada prato com cara de \"quero agora\"","Monta promoções com a conta da margem feita"]],
+  ["Marketplace","Ele entra na sua loja do iFood e trabalha nela por você",["Ajusta fotos, nomes e descrições","Responde as avaliações uma por uma","Analisa os concorrentes da sua região e mostra onde você perde pedido"]],
+  ["Instagram","Ele produz o seu conteúdo por você",["Cria os posts do mês inteiro: ideias, legendas e artes","Escreve e edita os seus Reels","Responde os clientes no direct"]],
+  ["WhatsApp","Ele transforma conversa em pedido por você",["Monta o roteiro de atendimento que converte","Escreve as mensagens pra cliente sumido voltar a comprar","Deixa tudo pronto pra disparar"]],
+  ["Google","Ele coloca você na frente de quem está com fome perto de você",["Faz o diagnóstico completo do seu Google Meu Negócio","Ajusta o que está te escondendo nas buscas","Responde as avaliações do Google no tom da sua marca"]]
+];
+document.getElementById("items").innerHTML = items.map(([t,s,l])=>`<li><h3>${t}</h3><p>${s}</p><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></li>`).join("") + `<li class="plus"><h3>+ a integração</h3><p>O passo a passo pra deixar o Claude conectado no seu computador e fazendo tudo isso no seu negócio.</p><a class="btn" href="https://pay.kiwify.com.br/GPEGr9Q">Quero minha vaga</a></li>`;
+
+const faq = [
+  ["Preciso entender de tecnologia?","Não. A aula foi feita pra dono de negócio do food, não pra programador. Eu mostro o passo a passo e você recebe os comandos prontos."],
+  ["Preciso pagar alguma coisa além da aula?","Pra ter o Claude mexendo no seu computador como eu mostro, você precisa do plano pago dele. Na aula eu explico qual plano usar e como configurar."],
+  ["E se eu não conseguir assistir ao vivo?","Escolha o ingresso com gravação vitalícia: você assiste quando quiser e volta na aula sempre que precisar."],
+  ["Serve pra restaurante, confeitaria e marmitaria?","Sim. Tudo que eu mostro serve pra qualquer negócio do food que vende no balcão, no delivery ou nos dois."],
+  ["Como recebo o link da aula?","Logo depois da compra você entra no grupo de WhatsApp da aula, onde eu mando o link e os avisos."]
+];
+document.getElementById("faq").innerHTML = faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+
+document.querySelectorAll("[data-plan]").forEach(a=>{ a.href = a.dataset.plan==="rec" ? CHECKOUT_REC : CHECKOUT_LIVE; });
+const target = LIVE;
+const pad = n=>String(n).padStart(2,"0");
+function tick(){
+  let d = Math.max(0, target - Date.now());
+  const s = Math.floor(d/1000);
+  document.getElementById("cd").textContent = Math.floor(s/86400);
+  document.getElementById("ch").textContent = pad(Math.floor(s%86400/3600));
+  document.getElementById("cm").textContent = pad(Math.floor(s%3600/60));
+  document.getElementById("cs").textContent = pad(s%60);
+}
+tick(); setInterval(tick,1000);
+const st=document.getElementById("sticky"), cov=document.querySelector(".cover"), off=document.getElementById("oferta");
+const upd=()=>{const y=scrollY, past=y>cov.offsetHeight*0.8, atOffer=off.getBoundingClientRect().top<innerHeight&&off.getBoundingClientRect().bottom>0; st.classList.toggle("on",past&&!atOffer)};
+addEventListener("scroll",upd,{passive:true}); upd();
+}
+</script>
+</body>
+</html>
