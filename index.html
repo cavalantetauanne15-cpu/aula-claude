@@ -61,7 +61,7 @@ section{padding:80px 0}
     <span class="tag">AULA AO VIVO · TERÇA, 22/12 · 9H</span>
     <h1>o <span class="y">claude</span> trabalhando no seu delivery</h1>
     <p class="sub">Em 2 horas, ao vivo, você vê o Claude fazendo na minha tela o que hoje toma o seu dia: cardápio, avaliações, estratégias, análises completas, posts e edições.</p>
-    <a class="btn" href="https://pay.kiwify.com.br/GPEGr9Q" data-cta>Quero minha vaga a partir de R$ 47</a>
+    <a class="btn" href="#oferta" data-cta>Quero minha vaga a partir de R$ 47</a>
     <div class="when"><span>📅 <b>Terça, 22 de dezembro</b></span><span>⏰ <b>9h às 11h</b> (Brasília)</span><span>💻 <b>Online, ao vivo</b></span></div>
     <p class="sig"><b>Tauanne Cavalcante</b> · 9 anos como cozinheira, mais de 10 negócios abertos no food e hoje CEO da TP: +R$ 50 milhões em vendas para os clientes em 2026.</p>
   </div></div>
@@ -268,7 +268,7 @@ footer{padding:36px 20px;text-align:center;color:var(--muted);font-size:14px;bac
 .sticky a{display:inline-block;background:#fff;color:var(--red);font-weight:800;letter-spacing:.1em;font-size:15px;padding:13px 34px;border-radius:999px;text-decoration:none}
 footer{padding-bottom:130px}
 </style>
-<div class="sticky" id="sticky"><p>Aula ao vivo terça, 22/12, às 9h. As vagas fecham no início da aula.</p><a href="https://pay.kiwify.com.br/GPEGr9Q">QUERO MINHA VAGA</a></div>
+<div class="sticky" id="sticky"><p>Aula ao vivo terça, 22/12, às 9h. As vagas fecham no início da aula.</p><a href="#oferta">QUERO MINHA VAGA</a></div>
 <script>
 {
 const CHECKOUT_LIVE = "https://pay.kiwify.com.br/GPEGr9Q"; // link da Kiwify (R$ 47, ao vivo)
@@ -281,7 +281,7 @@ const items = [
   ["WhatsApp","Ele transforma conversa em pedido por você",["Monta o roteiro de atendimento que converte","Escreve as mensagens pra cliente sumido voltar a comprar","Deixa tudo pronto pra disparar"]],
   ["Google","Ele coloca você na frente de quem está com fome perto de você",["Faz o diagnóstico completo do seu Google Meu Negócio","Ajusta o que está te escondendo nas buscas","Responde as avaliações do Google no tom da sua marca"]]
 ];
-document.getElementById("items").innerHTML = items.map(([t,s,l])=>`<li><h3>${t}</h3><p>${s}</p><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></li>`).join("") + `<li class="plus"><h3>+ a integração</h3><p>O passo a passo pra deixar o Claude conectado no seu computador e fazendo tudo isso no seu negócio.</p><a class="btn" href="https://pay.kiwify.com.br/GPEGr9Q">Quero minha vaga</a></li>`;
+document.getElementById("items").innerHTML = items.map(([t,s,l])=>`<li><h3>${t}</h3><p>${s}</p><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></li>`).join("") + `<li class="plus"><h3>+ a integração</h3><p>O passo a passo pra deixar o Claude conectado no seu computador e fazendo tudo isso no seu negócio.</p><a class="btn" href="#oferta">Quero minha vaga</a></li>`;
 
 const faq = [
   ["Preciso entender de tecnologia?","Não. A aula foi feita pra dono de negócio do food, não pra programador. Eu mostro o passo a passo e você recebe os comandos prontos."],
